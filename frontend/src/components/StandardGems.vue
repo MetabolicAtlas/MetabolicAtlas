@@ -49,8 +49,7 @@
                 </div>
               </article>
               <div class="content">
-                Updated on <time datetime="2016-1-1">{{ repo.lastUpdated }}</time
-                ><br />
+                Updated on <time datetime="2016-1-1">{{ repo.lastUpdated }}</time><br />
                 {{ repo.commits }} commits by {{ repo.contributors }} contributors
               </div>
             </div>
