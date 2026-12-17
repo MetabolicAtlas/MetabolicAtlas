@@ -4,10 +4,10 @@ import fetch from 'node-fetch';
 // of existing models, or new models) is added to the project.
 const CORRECT_DATA = {
   'Human-GEM': {
-    version: '2.1.1',
-    gene_count: 2870,
-    reaction_count: 12748,
-    metabolite_count: 8374,
+    version: '2.2.0',
+    gene_count: 2859,
+    reaction_count: 12677,
+    metabolite_count: 8349,
   },
   'Yeast-GEM': {
     version: '8.6.2',
