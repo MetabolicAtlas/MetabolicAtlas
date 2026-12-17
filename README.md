@@ -119,6 +119,7 @@ import-pg-db <CONTEXT>
 - To update the GotEnzymes database: `import-pg-db [CONTEXT]`
   - If `CONTEXT` is not provided, the local GotEnzymes database will be reconstructed.
 - To (re-)import the Neo4j database: `import-neo4j-db`
+  - `build-stack` already imports the Neo4j database. On a database that holds data, `import-neo4j-db` exceeds the 40 s transaction timeout and is rolled back.
 
 ### A note to Unix/Linux users
 
